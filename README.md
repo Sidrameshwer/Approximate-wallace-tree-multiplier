@@ -4,7 +4,8 @@ Tool used is Cadence Virtuoso.
 - Added the partial prodcuts as done in a wallace tree multipliers.
 
 This is the addition method stage wiase for a 8x8 wallace tree multiplier.
-<img width="500" height="622" alt="image" src="https://github.com/user-attachments/assets/66b05dd5-6a8e-4368-9d3b-ea216277e45d" />
+<img width="595" height="605" alt="image" src="https://github.com/user-attachments/assets/8e363f68-1323-4275-97e0-8e596fe3230d" />
+
 - Used approximate HAs and FAs in place of exact HAs and FAs.
 - This reduces the number of transistors, hence the area, with a trade off in the accuracy.
 
